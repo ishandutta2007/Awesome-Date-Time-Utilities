@@ -62,6 +62,14 @@ A curated overview of managed APIs for coordinate-to-timezone resolution, intern
 | **[TimeZoneDB](https://timezonedb.com/)** | **Independent / Indie Micro-SaaS: <$1M Revenue** | **$5.00 / month** (or $50.00 / year) | **Unlimited requests** with a strict rate ceiling of **1 request per second** (personal & non-commercial use only) | Fast, lightweight REST API and downloadable timezone database querying time by coordinates, country, or zone. |
 | **[TimeAPI.io](https://timeapi.io)** | **Independent / Open Developer Tool: <$1M Revenue** | **$0.00 / month** (community-supported; paid enterprise SLA plans in development) | **Free forever with high-volume fair usage** (no mandatory billing or API keys required) | Community-driven time conversion, timezone calculation, and date formatting REST API. |
 
+### Browser-based converters
+
+These hosted tools run conversions locally; they are not remote time APIs.
+
+| Tool | License | Price | Free limits | Description |
+| :--- | :--- | :--- | :--- | :--- |
+| [BestJSON Unix Timestamp Converter](https://bestjson.com/unix-timestamp-converter) | Hosted proprietary; source not published | $0; no account or card | Local files up to 20 MB; operation and device limits apply | Convert Unix seconds or milliseconds to UTC, local and ISO dates, or an ISO date to an epoch timestamp, in the browser. |
+
 ---
 
 ## 💻 Open-Source GitHub Projects
